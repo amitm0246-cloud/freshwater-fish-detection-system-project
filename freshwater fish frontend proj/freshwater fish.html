@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Freshwater Fish Disease Detection System</title>
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+  <bg color = blue></bg>
+  <!-- Header Section -->
+  <header class="header">
+    <h1>Freshwater Fish Disease Detection System</h1>
+    <p>Detect diseases affecting your freshwater fish and get treatment recommendations.</p>
+    <button onclick="scrollToForm()">Start Diagnosis</button>
+  </header>
+
+  <!-- Disease Detection Form -->
+  <section id="form-section" class="disease-form-section">
+    <h2>Enter Fish Symptoms</h2>
+    <form id="disease-form" class="disease-form">
+      <label for="symptoms">Symptoms:</label>
+      <input type="text" id="symptoms" name="symptoms" placeholder="E.g., white spots, lethargy">
+
+      <label for="file-upload">Upload Fish Image:</label>
+      <input type="file" id="file-upload" name="file-upload" accept="image/*">
+
+      <button type="button" onclick="submitForm()">Submit</button>
+    </form>
+  </section>
+
+  <!-- Result Section -->
+  <section id="result-section" class="result-section">
+    <h2>Detected Disease: <span id="disease-name">None</span></h2>
+    <p><strong>Description:</strong> <span id="disease-description">No data available.</span></p>
+    <p><strong>Treatment:</strong> <span id="disease-treatment">No treatment available.</span></p>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>

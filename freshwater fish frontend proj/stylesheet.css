@@ -1,0 +1,109 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f9f9;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Header Section */
+.header {
+  background-color: #81d4fa;
+  padding: 40px 20px;
+  border-radius: 10px;
+  margin-bottom: 40px;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  color: #fff;
+}
+
+.header p {
+  font-size: 1.2rem;
+  margin: 10px 0;
+  color: #f5f5f5;
+}
+
+.header button {
+  background-color: #0288d1;
+  color: white;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.header button:hover {
+  background-color: #0277bd;
+}
+
+/* Disease Detection Form Section */
+.disease-form-section {
+  background-color: #e0f7fa;
+  padding: 40px;
+  border-radius: 10px;
+  margin-bottom: 40px;
+}
+
+
+.disease-form-section h2 {
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+.disease-form label {
+  display: block;
+  margin: 10px 0;
+  font-size: 1.1rem;
+}
+
+.disease-form input {
+  width: 80%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #0288d1;
+  border-radius: 5px;
+}
+
+.disease-form button {
+  background-color: #0288d1;
+  color: white;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.disease-form button:hover {
+  background-color: #0277bd;
+}
+
+/* Result Section */
+.result-section {
+  background-color: #ffecb3;
+  padding: 40px;
+  border-radius: 10px;
+  display: none; /* Hidden by default */
+}
+
+.result-section h2 {
+  color: #d32f2f;
+  margin-bottom: 10px;
+}
+
+.result-section p {
+  font-size: 1.2rem;
+  margin-bottom:10px;
+}
